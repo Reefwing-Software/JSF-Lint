@@ -1,3 +1,5 @@
+![license](https://img.shields.io/badge/license-MIT-green) ![release](https://img.shields.io/github/release-date/Reefwing-Software/Reefwing-AHRS?color="red") ![open source](https://badgen.net/badge/open/source/blue?icon=github)
+
 # JSF Linter for Embedded AI
 
 A configurable C++ linter based on simplified [JSF AV C++ Coding Standards](https://www.stroustrup.com/JSF-AV-rules.pdf) (Lockheed Martin, 2005), adapted for embedded AI and edge deployment contexts.
