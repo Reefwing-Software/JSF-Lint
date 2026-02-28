@@ -24,6 +24,7 @@ except ImportError:
     print("PyYAML required. Install with: pip install pyyaml", file=sys.stderr)
     sys.exit(1)
 
+__version__ = "1.0.0"
 
 # =============================================================================
 # Data Structures
@@ -812,6 +813,11 @@ def main():
         action="store_true",
         help="Exit with code 1 if any errors found",
     )
+    parser.add_argument(
+    "--version", "-V",
+    action="version",
+    version=f"jsf_lint {__version__}",
+)
 
     args = parser.parse_args()
     config_path = find_config(args.config)
