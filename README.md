@@ -1,4 +1,4 @@
-# JSF AV Linter for Embedded AI Book
+# JSF AV Linter for Embedded AI
 
 A configurable C++ linter based on simplified [JSF AV C++ Coding Standards](https://www.stroustrup.com/JSF-AV-rules.pdf) (Lockheed Martin, 2005), adapted for embedded AI and edge deployment contexts.
 
@@ -38,7 +38,7 @@ python3 jsf_lint.py src/ --format github --error-exit
 
 ### Option A: Project-Level CLAUDE.md (Recommended)
 
-Copy `CLAUDE.md` and the linter files into your book project root:
+Copy `CLAUDE.md` and the linter files into your project root:
 
 ```
 my-embedded-ai-book/
@@ -239,9 +239,11 @@ This is a regex-based linter, not a full AST parser. It will not catch:
 - Template instantiation issues
 - Semantic type narrowing
 
-For production safety-critical work, pair this linter with clang-tidy,
+The C-style cast checker intentionally exempts `(void)` casts, which are a standard idiom for suppressing unused-variable warnings in embedded C++.
+
+**For production safety-critical work, pair this linter with clang-tidy,
 MISRA checkers, or Polyspace. This tool is designed for rapid feedback
-during book example development.
+during example development.**
 
 ## License
 
