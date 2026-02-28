@@ -1,4 +1,4 @@
-![license](https://img.shields.io/badge/license-MIT-green) ![release](https://img.shields.io/github/release-date/Reefwing-Software/Reefwing-AHRS?color="red") ![open source](https://badgen.net/badge/open/source/blue?icon=github)
+![license](https://img.shields.io/badge/license-MIT-green) ![release](https://img.shields.io/github/release-date/Reefwing-Software/JSF-Lint?color="red") ![open source](https://badgen.net/badge/open/source/blue?icon=github)
 
 # JSF Linter for Embedded AI
 
