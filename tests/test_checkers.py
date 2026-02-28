@@ -3,10 +3,10 @@
 test_checkers.py - Unit tests for jsf_lint rule checkers.
 
 Run from the repository root:
-    python3 -m pytest tests/test_checkers.py -v
+    python -m pytest tests/test_checkers.py -v
 
 Or without pytest:
-    python3 tests/test_checkers.py
+    python tests/test_checkers.py
 """
 
 import json

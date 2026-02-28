@@ -8,22 +8,22 @@ This project uses a custom C++ linter based on simplified JSF AV (Joint Strike F
 
 Lint a single file:
 ```bash
-python3 jsf_lint.py path/to/file.cpp
+python jsf_lint.py path/to/file.cpp
 ```
 
 Lint an entire directory:
 ```bash
-python3 jsf_lint.py src/
+python jsf_lint.py src/
 ```
 
 JSON output (for tooling integration):
 ```bash
-python3 jsf_lint.py src/ --format json
+python jsf_lint.py src/ --format json
 ```
 
 GitHub Actions annotation format:
 ```bash
-python3 jsf_lint.py src/ --format github --error-exit
+python jsf_lint.py src/ --format github --error-exit
 ```
 
 ### Rule Configuration

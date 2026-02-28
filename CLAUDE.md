@@ -15,15 +15,15 @@ This repository is the JSF-Lint tool itself: a configurable Python-based C++ lin
 
 ```bash
 # Run the linter
-python3 jsf_lint.py <file_or_directory>
-python3 jsf_lint.py <target> --format json           # JSON output for tooling
-python3 jsf_lint.py <target> --format github         # GitHub Actions annotations
-python3 jsf_lint.py <target> --config custom.yaml    # Non-default config
-python3 jsf_lint.py <target> --error-exit            # Exit 1 if any errors found
+python jsf_lint.py <file_or_directory>
+python jsf_lint.py <target> --format json           # JSON output for tooling
+python jsf_lint.py <target> --format github         # GitHub Actions annotations
+python jsf_lint.py <target> --config custom.yaml    # Non-default config
+python jsf_lint.py <target> --error-exit            # Exit 1 if any errors found
 
 # Run tests (from repo root)
-python3 -m pytest tests/test_checkers.py -v
-python3 tests/test_checkers.py                       # Without pytest
+python -m pytest tests/test_checkers.py -v
+python tests/test_checkers.py                       # Without pytest
 
 # Install dependencies
 pip install pyyaml

@@ -1,5 +1,5 @@
 # =============================================================================
-# Embedded AI Book Linter Rules
+# Embedded AI Linter Rules
 # Based on JSF AV C++ Coding Standards (Doc. No. 2RDU00001 Rev C)
 # Simplified for embedded AI / edge deployment contexts
 #
@@ -11,7 +11,7 @@
 # =============================================================================
 
 meta:
-  name: "Embedded AI Book Linter"
+  name: "Embedded AI Linter"
   version: "1.0.0"
   description: >
     Simplified JSF AV rules adapted for safety-aware embedded C++ code
