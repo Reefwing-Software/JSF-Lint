@@ -1,0 +1,4 @@
+pyyaml>=6.0
+
+# Dev dependencies (optional, for running tests)
+# pytest>=7.0
