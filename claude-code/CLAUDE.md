@@ -1,4 +1,4 @@
-# Embedded AI Book - C++ Coding Standards
+# Embedded AI - C++ Coding Standards
 
 ## Linter
 

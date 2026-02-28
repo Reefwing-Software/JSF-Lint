@@ -1,4 +1,4 @@
-# JSF AV Linter for Embedded AI
+# JSF Linter for Embedded AI
 
 A configurable C++ linter based on simplified [JSF AV C++ Coding Standards](https://www.stroustrup.com/JSF-AV-rules.pdf) (Lockheed Martin, 2005), adapted for embedded AI and edge deployment contexts.
 
